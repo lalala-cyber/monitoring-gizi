@@ -1,6 +1,3 @@
 # monitoring-gizi
 
-## Setup (local)
-1. Buat database MySQL: `monitoring_gizi`
-2. Salin `config.example.php` menjadi `config.php` lalu sesuaikan kredensialnya
-3. Jalankan via XAMPP/Apache, lalu buka `login.php`
+Project PHP untuk monitoring gizi (jalankan via XAMPP/Apache, bukan langsung di GitHub).
